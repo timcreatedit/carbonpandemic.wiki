@@ -4,14 +4,14 @@
 * Kann man sich darauf ausruhen?
 
 
-# Stand
+## Stand
 > * Noch nicht gestartet (X)
 > * In progress ()
 > * Fertig ()
 
-# Ergebnisse:
+## Ergebnisse:
 * ...
 
 
-# Auffälligkeiten: 
+## Auffälligkeiten: 
 * ...
