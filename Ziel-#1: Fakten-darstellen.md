@@ -1,4 +1,4 @@
-**Beschreibung: **
+** Beschreibung: **
 * Zusammenhang des Corona Ausbruchs, der Fallzahlen und der Lockdown-Maßnahmen mit dem CO2-Ausstoss
 * Veränderungen in welchen Sektoren in welchem Maße?
 
