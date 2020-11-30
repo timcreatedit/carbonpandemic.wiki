@@ -8,7 +8,8 @@
 > * Fertig ()
 
 # Ergebnisse:
-
+* ...
 
 
 # Auffälligkeiten: 
+* ...
