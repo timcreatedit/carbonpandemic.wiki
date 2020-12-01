@@ -15,4 +15,6 @@
 * ...
 
 ## Geeignete Datensätze: 
-* ...
+* COVID-19 cases worldwide.json
+* carbon-monitor-maingraphdatas.json
+* ein Datensatz mit Lockdowns?
