@@ -15,3 +15,6 @@
 
 ## Auffälligkeiten: 
 * ...
+
+## Geeignete Datensätze: 
+* ...
