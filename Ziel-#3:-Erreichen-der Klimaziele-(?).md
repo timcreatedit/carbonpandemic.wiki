@@ -18,4 +18,5 @@
 * ...
 
 ## Geeignete Datensätze: 
-* ...
+* historical_co2_data_whole_world.json
+* 1960-2018_by_country.json
