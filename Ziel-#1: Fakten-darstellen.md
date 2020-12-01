@@ -13,3 +13,6 @@
 
 ## Auffälligkeiten: 
 * ...
+
+## Geeignete Datensätze: 
+* ...
