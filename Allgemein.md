@@ -10,6 +10,7 @@ InfoVis-Gruppe-13
 **Nützliche Tutorials**:
 * GitHub Issues: https://www.youtube.com/watch?v=TKJ4RdhyB5Y
 * Tooltips: https://www.d3-graph-gallery.com/graph/interactivity_tooltip.html#template
+*           https://www.d3-graph-gallery.com/graph/scatter_tooltip.html
 
 
 
