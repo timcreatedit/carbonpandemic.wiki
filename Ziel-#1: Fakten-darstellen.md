@@ -7,8 +7,9 @@
 > * In progress ()
 > * Fertig ()
 
-## Ergebnisse:
-* Hover-Interaktion 
+## Features:
+* Hover-Interaktion mit dem Co2- und Corona-Graphen 
+-> genaueres Anzeigen von detaillierteren Informationen: gewähltes Datum, zugehörige Werte des Graphen und teils zugehörige Prozentanzeigen. (Detail on Demand)
 
 
 ## Auffälligkeiten: 
