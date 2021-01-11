@@ -8,7 +8,7 @@
 > * Fertig ()
 
 ## Ergebnisse:
-* ...
+* Hover-Interaktion 
 
 
 ## Auffälligkeiten: 
