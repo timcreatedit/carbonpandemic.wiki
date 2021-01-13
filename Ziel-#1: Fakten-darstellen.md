@@ -22,15 +22,7 @@
 > * [ ] Wechsel in Covid Chart zwischen Faktoren (Neuinfektionen, Gesamt, R-Wert)
 
 
-## Features:
-### Grundlegende Architektur
-* Einrichtung eines Data Services, der einfachen (nach Bedarf gefilterten) Zugriff auf die Datensätze bietet (**Tim Lehmann**)
-* Projektarchitektur, die Reaktiviert aller Unterkomponenten ermöglicht, bspw. auf die Länderauswahl (**Tim Lehmann**)
-* Einrichtung eines Scroll Services, der die scrollbasierte Veränderung der Komponenten ermöglicht (**Tim Lehmann**)
-
-#### Auffälligkeiten
-Dank der Features, die Angular standardmäßig mitbringt, war die Grundlegende Architektur relativ einfach aufzusetzen und es ist uns möglich, eine sehr robuste Projektstruktur zu haben, die allen später auftretenden Anforderungen und Erweiterungen ohne große Probleme standgehalten hat. Zwar traten einige kleinere Probleme beim Zusammenspiel von Angular und D3 auf, da beide Frameworks sehr unterschiedliche Konzepte mit sich bringen, allerdings konnten wir alle diese Probleme mit etwas Recherche lösen.
-
+## Features: 
 ### Darstellung der Co2-Daten für 2019 und 2020 als Line Graph
 * Dynamische Verarbeitung und Berechnung der relevanten Daten (**Tim Lehmann**)
 * Erstellen des Co2 Graphen, Styling,(**Tim Lehmann**)
