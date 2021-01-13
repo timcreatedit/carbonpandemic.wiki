@@ -47,6 +47,9 @@ Zu Beginn nahmen wir an, dass wir die Animationen der Graphen ganz zum Schluss e
 * Darstellung der Daten als Difference-Chart (**Tim Lehmann**)
 * Übergangsanimation beim Scrollen in den zweiten Abschnitt (**Tim Lehmann**)
 
+#### Auffälligkeiten
+Ein difference chart wird in D3 mithilfe von clip-paths umgesetzt. Jede Differenzfläche wird auf einer Seite von einem clip-path abgeschnitten. Das D3 Beispiel zu diesem Typ Graphen ist allerdings sehr spärlich dokumentiert, und es wird nicht genau gezeigt, welcher clip-path welche Funktion hat. Wenn man dann das Beispiel nicht 1:1 übernehmen kann (bspw. weil die Daten anders aufgebaut sind), ist es sehr schwierig zu verstehen welche Anpassungen man vornehmen muss. 
+
 ### Hover-Interaktion mit dem Co2- und Corona-Graphen 
 * genaueres Anzeigen von detaillierteren Informationen: gewähltes Datum, zugehörige Werte des Graphen und teils zugehörige Prozentanzeigen. - Detail on Demand (**Niklas Hirsch**)
 
