@@ -13,7 +13,7 @@
 
 ### Diagramm für den CO2-Ausstoss über viele Jahre hinweg 
 
-###Graph für den historischen CO2-Ausstoss
+#### Graph für den historischen CO2-Ausstoss
 * Darstellen des durchschnittlichen CO2-Ausstosses pro Tag von 1750 bis 2020 auf der gesamten Welt (**Niklas Esch**)
 * **Auffälligkeiten:** Dank des einheitlichen Aufbaus des Projekts konnten für dieses Diagramm viele Teile der anderen Diagramme wiederverwendet werden. Auch, dass das Parsen der Daten schon vorbereitet war, machte die Arbeit bei diesem Feature einfach und schnell. Ein Problem bei der korrekten Darstellung des Graphen gab es durch das Zusammenspiel von angular und d3js, das jedoch durch das Hintergrundwissen eines anderen Teammitglieds schnell gelöst werden konnte. 
 
