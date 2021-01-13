@@ -8,6 +8,29 @@
 > * Fertig ()
 
 ## Features:
+### Grundlegende Architektur
+* Einrichtung eines Data Services, der einfachen (nach Bedarf gefilterten) Zugriff auf die Datensätze bietet (**Tim Lehmann**)
+* Projektarchitektur, die Reaktiviert aller Unterkomponenten ermöglicht, bspw. auf die Länderauswahl (**Tim Lehmann**)
+* Einrichtung eines Scroll Services, der die scrollbasierte Veränderung der Komponenten ermöglicht (**Tim Lehmann**)
+* **Auffälligkeiten:** Dank der Features, die Angular standardmäßig mitbringt, war die Grundlegende Architektur relativ einfach aufzusetzen und es ist uns möglich, eine sehr robuste Projektstruktur zu haben, die allen später auftretenden Anforderungen und Erweiterungen ohne große Probleme standgehalten hat. Zwar traten einige kleinere Probleme beim Zusammenspiel von Angular und D3 auf, da beide Frameworks sehr unterschiedliche Konzepte mit sich bringen, allerdings konnten wir alle diese Probleme mit etwas Recherche lösen.
+
+### Darstellung der Co2-Daten für 2019 und 2020 als Line Graph
+* Erstellen des Co2 Graphen, Berechnung der relevanten Daten, Styling, Reaktivität und Animation bei Änderung des Landes (**Tim Lehmann**)
+* Einarbeitung von dynamischen Fakten als Textbausteine in den Beschreibungstext (**Tim Lehmann**)
+* **Auffälligkeiten**: Da dies der erste große Kontaktpunkt mit D3 des Projekts war, war für dieses Feature sehr viel Internetrecherche notwendig. Die D3 API ist meiner Einschätzung nach nicht wirklich intuitiv, gerade das generieren von Funktionen (bspw. für die Achsenberechnung), die dann aber als variablen gespeichert werden wird oft nicht ausreichend erklärt und ich habe etwas gebraucht, bis ich die se Konzepte verstanden habe. Zudem kamen zu Beginn einige Probleme im Zusammenspiel mit Angular auf. Die Angular-eigene encapsulation, bei der CSS styling immer nur für die aktuelle Komponente gilt, funktioniert nicht mit den dynamisch generierten d3 SVGs. Daher müssen Angular-Komponenten, die D3 Graphen enthalten zu beginn richtig konfiguriert werden:
+
+```typescript
+@Component({
+  ...
+  // Needed so that d3 components get styled correctly
+  encapsulation: ViewEncapsulation.None,
+  ...
+})
+```
+
+Zu Beginn nahmen wir an, dass wir die Animationen der Graphen ganz zum Schluss einbauen würden, allerdings war das Einbauen von Animationen zum Übergang zwischen verschiedenen Daten und Zuständen des Graphen dank D3 so trivial, dass dieses Feature schon von Anfang an verfügbar war. Dementsprechend haben wir unseren Plan angepasst.
+
+
 #### Hover-Interaktion mit dem Co2- und Corona-Graphen 
 * genaueres Anzeigen von detaillierteren Informationen: gewähltes Datum, zugehörige Werte des Graphen und teils zugehörige Prozentanzeigen. - Detail on Demand (**Niklas Hirsch**)
 * **Auffälligkeiten:** Anfangs hatte ich Schwierigkeiten ein Tooltip zu erstellen das sich mit der Maus mit bewegt und bei dem dynamisch der Text verändert und an die Daten angepasst wir. Auch das Errechnen der zugehörigen Daten zur jeweiligen Mausposititon war nicht so einfach. Zudem stellte sich das Anordnen des Textes bei veränderter Zeilenanzahl, Größe, Länge des Textes als Herausforderung dar.
