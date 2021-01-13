@@ -7,21 +7,22 @@
 
 ## Stand
 > **Must Have Features**
-> * [X] Line Chart: CO2-Emissionen 2019/2020
-> * [X] Line Chart: COVID-19 Fälle
-> * [X] Länderauswahl - Dropdown Menü
-> * [X] Scrollbasierte Änderungen am CO2 Graphen
-> * [X] Anzeige der Änderung zum Vorjahr
-> * [X] Aufteilung in Sektoren
-> * [X] Dynamische Informationen im Erklärungstext je nach Länderwahl
-> * [X] Visualisierung der Lockdown Phasen
+> * [X] Sektoren visualisier als Stacked-area Chart
+> * [X] Detaillierte Informationen beim Hover - genauere Zahlenansicht, Prozentanzeige (Hover-Funktion)
+> * [X] Länderauswähl - Dropdown Menü
+> * [X] Beschreibende und erklärende Texte
+> * [X] 
+> * [X] 
+> * [X] 
+> * [X] 
 
 > **Nice to Have Features**
-> * [X] Animierte Änderungen
-> * [X] Detaillierte Informationen beim Hovern (Hover-Funktion)
-> * [ ] Wechsel zwischen absoluten und relativen Daten
-> * [ ] Vergleichsmodus von 2 Ländern
-> * [ ] Wechsel in Covid Chart zwischen Faktoren (Neuinfektionen, Gesamt, R-Wert)
+> * [X] Animationen
+> * [X] Anzeige der anteiligen Änderungen je Sektor
+> * [ ] Toggles für Sektor & Gesamtübersicht
+> * [ ] 
+> * [ ] 
+
 
 ## Features:
 
