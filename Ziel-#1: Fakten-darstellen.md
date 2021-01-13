@@ -12,14 +12,18 @@
 * Einrichtung eines Data Services, der einfachen (nach Bedarf gefilterten) Zugriff auf die Datensätze bietet (**Tim Lehmann**)
 * Projektarchitektur, die Reaktiviert aller Unterkomponenten ermöglicht, bspw. auf die Länderauswahl (**Tim Lehmann**)
 * Einrichtung eines Scroll Services, der die scrollbasierte Veränderung der Komponenten ermöglicht (**Tim Lehmann**)
-* **Auffälligkeiten:** Dank der Features, die Angular standardmäßig mitbringt, war die Grundlegende Architektur relativ einfach aufzusetzen und es ist uns möglich, eine sehr robuste Projektstruktur zu haben, die allen später auftretenden Anforderungen und Erweiterungen ohne große Probleme standgehalten hat. Zwar traten einige kleinere Probleme beim Zusammenspiel von Angular und D3 auf, da beide Frameworks sehr unterschiedliche Konzepte mit sich bringen, allerdings konnten wir alle diese Probleme mit etwas Recherche lösen.
+
+#### Auffälligkeiten
+Dank der Features, die Angular standardmäßig mitbringt, war die Grundlegende Architektur relativ einfach aufzusetzen und es ist uns möglich, eine sehr robuste Projektstruktur zu haben, die allen später auftretenden Anforderungen und Erweiterungen ohne große Probleme standgehalten hat. Zwar traten einige kleinere Probleme beim Zusammenspiel von Angular und D3 auf, da beide Frameworks sehr unterschiedliche Konzepte mit sich bringen, allerdings konnten wir alle diese Probleme mit etwas Recherche lösen.
 
 ### Darstellung der Co2-Daten für 2019 und 2020 als Line Graph
 * Dynamische Verarbeitung und Berechnung der relevanten Daten (**Tim Lehmann**)
 * Erstellen des Co2 Graphen, Styling,(**Tim Lehmann**)
 * Reaktivität und Animation bei Änderung des Landes (**Tim Lehmann**)
 * Einarbeitung von dynamischen Fakten als Textbausteine in den Beschreibungstext (**Tim Lehmann**)
-* **Auffälligkeiten**: Da dies der erste große Kontaktpunkt mit D3 des Projekts war, war für dieses Feature sehr viel Internetrecherche notwendig. Die D3 API ist meiner Einschätzung nach nicht wirklich intuitiv, gerade das generieren von Funktionen (bspw. für die Achsenberechnung), die dann aber als variablen gespeichert werden wird oft nicht ausreichend erklärt und ich habe etwas gebraucht, bis ich die se Konzepte verstanden habe. Zudem kamen zu Beginn einige Probleme im Zusammenspiel mit Angular auf. Die Angular-eigene encapsulation, bei der CSS styling immer nur für die aktuelle Komponente gilt, funktioniert nicht mit den dynamisch generierten d3 SVGs. Daher müssen Angular-Komponenten, die D3 Graphen enthalten zu beginn richtig konfiguriert werden:
+
+#### Auffälligkeiten
+Da dies der erste große Kontaktpunkt mit D3 des Projekts war, war für dieses Feature sehr viel Internetrecherche notwendig. Die D3 API ist meiner Einschätzung nach nicht wirklich intuitiv, gerade das generieren von Funktionen (bspw. für die Achsenberechnung), die dann aber als variablen gespeichert werden wird oft nicht ausreichend erklärt und ich habe etwas gebraucht, bis ich die se Konzepte verstanden habe. Zudem kamen zu Beginn einige Probleme im Zusammenspiel mit Angular auf. Die Angular-eigene encapsulation, bei der CSS styling immer nur für die aktuelle Komponente gilt, funktioniert nicht mit den dynamisch generierten d3 SVGs. Daher müssen Angular-Komponenten, die D3 Graphen enthalten zu beginn richtig konfiguriert werden:
 
 ```typescript
 @Component({
