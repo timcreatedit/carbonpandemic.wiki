@@ -17,6 +17,10 @@
 * Darstellen des durchschnittlichen CO2-Ausstosses pro Tag von 1750 bis 2020 auf der gesamten Welt (**Niklas Esch**)
 * **Auffälligkeiten:** Dank des einheitlichen Aufbaus des Projekts konnten für dieses Diagramm viele Teile der anderen Diagramme wiederverwendet werden. Auch, dass das Parsen der Daten schon vorbereitet war, machte die Arbeit bei diesem Feature einfach und schnell. Ein Problem bei der korrekten Darstellung des Graphen gab es durch das Zusammenspiel von angular und d3js, das jedoch durch das Hintergrundwissen eines anderen Teammitglieds schnell gelöst werden konnte. 
 
+#### Prognosegraphen
+* 2 Graphen, die den zukünftigen CO2-Ausstoss prognostizieren: Der erste auf Basis einer Quelle von 2019, der zweite berechnet aus den Werten der Quelle abzüglich des Prozentwertes der CO2-Ersparnisse von 2020 gegenüber 2019 (**Niklas Esch**)
+* **Auffälligkeiten:** Um für die Prognosegraphen die gleiche Implementierung wie für den Graphen der historischen Daten nutzen zu können, war es notwendig die Prognosedaten in den Datensatz der hist. Daten mit aufzunehmen und diesen zu erweitern. Das kostete zwar Zeit und Nerven, hatte aber den Vorteil, im Code sehr strukturiert und aufgeräumt vorgehen zu können. 
+
 #### Regler-Interaktion für das komplette Diagramm 
 * Einstellen der auf der x-Achse angezeigten Jahre mithilfe eines Bereichsreglers (**Yara Fanger**)
 * **Auffälligkeiten:** Eine Herausforderung war es Änderungen am Regler während der Laufzeit zu erkennen und als Antwort darauf eine Funktion zur Aktualisierung des Graphen aufzurufen. Auch die Umsetzung einer korrekten dynamischen Aktualisierung fiel mir anfangs nicht ganz leicht. Die meiste Zeit kostete es mich aber eine Lösung für die Beschränkung der Breite des Graphen auf die Breite der x-Achse zu finden, da dieser zunächst über die Achsen hinausging.
