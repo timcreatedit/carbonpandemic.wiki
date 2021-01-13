@@ -1,5 +1,6 @@
 ** Beschreibung: **
 * Zusammenhang des Corona Ausbruchs, der Fallzahlen und der Lockdown-Maßnahmen mit dem CO2-Ausstoss
+* Gegenüberstellung des CO2-Ausstosses von 2020 und 2019
 
 ## Stand
 > * Noch nicht gestartet (X)
