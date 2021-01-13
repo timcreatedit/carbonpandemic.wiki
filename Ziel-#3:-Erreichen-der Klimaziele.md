@@ -10,6 +10,11 @@
 > * Fertig (X)
 
 ## Features:
+
+### Graph für den CO2-Ausstoss über viele Jahre hinweg 
+* Einstellen der auf der y-Achse angezeigten Jahre mithilfe eines Bereichsreglers (**Yara Fanger**)
+* **Auffälligkeiten:** Eine Herausforderung war es Änderungen am Regler während der Laufzeit zu erkennen und als Antwort darauf eine Funktion zur Aktualisierung des Graphen aufzurufen. Auch die Umsetzung einer korrekten dynamischen Aktualisierung fiel mir anfangs nicht ganz leicht. Die meiste Zeit kostete es mich aber eine Lösung für die Beschränkung der Breite des Graphen auf die Breite der y-Achse zu finden, da dieser zunächst über die Achsen hinausging.
+
 #### Regler-Interaktion für den Prognosegraphen 
 * Einstellen der auf der y-Achse angezeigten Jahre mithilfe eines Bereichsreglers (**Yara Fanger**)
 * **Auffälligkeiten:** Eine Herausforderung war es Änderungen am Regler während der Laufzeit zu erkennen und als Antwort darauf eine Funktion zur Aktualisierung des Graphen aufzurufen. Auch die Umsetzung einer korrekten dynamischen Aktualisierung fiel mir anfangs nicht ganz leicht. Die meiste Zeit kostete es mich aber eine Lösung für die Beschränkung der Breite des Graphen auf die Breite der y-Achse zu finden, da dieser zunächst über die Achsen hinausging.
