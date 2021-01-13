@@ -7,6 +7,24 @@
 > * In progress ()
 > * Fertig ()
 
+> * **Must Have Features**
+> * Line Chart: CO2-Emissionen 2019/2020
+> * Line Chart: COVID-19 Fälle
+> * Länderauswahl - Dropdown Menü
+> * Scrollbasierte Änderungen am CO2 Graphen
+> * Anzeige der Änderung zum Vorjahr
+> * Aufteilung in Sektoren
+> * Dynamische Informationen im Erklärungstext je nach Länderwahl
+> * Visualisierung der Lockdown Phasen
+
+> * **Nice to Have Features**
+> * Animierte Änderungen
+> * Detaillierte Informationen beim Hovern (Hover-Funktion)
+> * Wechsel zwischen absoluten und relativen Daten
+> * Vergleichsmodus von 2 Ländern
+> * Wechsel in Covid Chart zwischen Faktoren (Neuinfektionen, Gesamt, R-Wert)
+> * Aufsummierte COVID-Daten (WORLD, ROW, EU28)
+
 ## Features:
 ### Grundlegende Architektur
 * Einrichtung eines Data Services, der einfachen (nach Bedarf gefilterten) Zugriff auf die Datensätze bietet (**Tim Lehmann**)
