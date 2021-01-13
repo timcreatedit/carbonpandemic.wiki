@@ -8,7 +8,7 @@
 > Fertig [X]
 
 > * **Must Have Features**
-> * Line Chart: CO2-Emissionen 2019/2020
+> * [X] Line Chart: CO2-Emissionen 2019/2020
 > * Line Chart: COVID-19 Fälle
 > * Länderauswahl - Dropdown Menü
 > * Scrollbasierte Änderungen am CO2 Graphen
