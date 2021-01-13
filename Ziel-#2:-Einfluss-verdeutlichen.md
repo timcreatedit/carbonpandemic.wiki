@@ -2,6 +2,7 @@
 * Größe der Auswirkung des Herunterfahrens des Lebens
 * Kann man sich darauf ausruhen?
 * Veränderungen in welchen Sektoren in welchem Maße?
+* Würde es reichen in einzelnen Sektoren Einschränkungen vorzunehmen?
 
 
 ## Stand
