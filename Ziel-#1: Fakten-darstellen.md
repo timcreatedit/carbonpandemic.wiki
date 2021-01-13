@@ -3,27 +3,28 @@
 * Gegenüberstellung des CO2-Ausstosses von 2020 und 2019
 
 ## Stand
-> Noch nicht gestartet [ ]
-> In progress [-]
-> Fertig [X]
+> * Noch nicht gestartet [ ]
+> * In progress [-]
+> * Fertig [X]
 
-> * **Must Have Features**
+> **Must Have Features**
 > * [X] Line Chart: CO2-Emissionen 2019/2020
-> * Line Chart: COVID-19 Fälle
-> * Länderauswahl - Dropdown Menü
-> * Scrollbasierte Änderungen am CO2 Graphen
-> * Anzeige der Änderung zum Vorjahr
-> * Aufteilung in Sektoren
-> * Dynamische Informationen im Erklärungstext je nach Länderwahl
-> * Visualisierung der Lockdown Phasen
+> * [X] Line Chart: COVID-19 Fälle
+> * [X] Länderauswahl - Dropdown Menü
+> * [X] Scrollbasierte Änderungen am CO2 Graphen
+> * [X] Anzeige der Änderung zum Vorjahr
+> * [X] Aufteilung in Sektoren
+> * [X] Dynamische Informationen im Erklärungstext je nach Länderwahl
+> * [X] Visualisierung der Lockdown Phasen
 
-> * **Nice to Have Features**
-> * Animierte Änderungen
-> * Detaillierte Informationen beim Hovern (Hover-Funktion)
+> **Nice to Have Features**
+> * [X] Animierte Änderungen
+> * [X] Detaillierte Informationen beim Hovern (Hover-Funktion)
+> * [-] Aufsummierte COVID-Daten (WORLD, ROW, EU28)
 > * Wechsel zwischen absoluten und relativen Daten
 > * Vergleichsmodus von 2 Ländern
 > * Wechsel in Covid Chart zwischen Faktoren (Neuinfektionen, Gesamt, R-Wert)
-> * Aufsummierte COVID-Daten (WORLD, ROW, EU28)
+
 
 ## Features:
 ### Grundlegende Architektur
