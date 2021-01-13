@@ -1,7 +1,7 @@
 ** Beschreibung: **
 * Größe der Auswirkung des Herunterfahrens des Lebens
-* Gegenüberstellung mit anderen Jahren
 * Kann man sich darauf ausruhen?
+* Veränderungen in welchen Sektoren in welchem Maße?
 
 
 ## Stand
