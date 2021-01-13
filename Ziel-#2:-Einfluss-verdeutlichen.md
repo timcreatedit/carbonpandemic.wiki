@@ -44,7 +44,7 @@ public getSectorsPerDay(country: Countries): {[id: string]: number | Date}[] {
     }
     return buffer;
   }
-``
+```
 
 
 ## Geeignete Datensätze: 
