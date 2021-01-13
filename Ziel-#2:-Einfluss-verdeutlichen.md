@@ -11,17 +11,10 @@
 > * [X] Detaillierte Informationen beim Hover - genauere Zahlenansicht, Prozentanzeige (Hover-Funktion)
 > * [X] Länderauswähl - Dropdown Menü
 > * [X] Beschreibende und erklärende Texte
-> * [X] 
-> * [X] 
-> * [X] 
-> * [X] 
 
 > **Nice to Have Features**
 > * [X] Animationen
-> * [X] Anzeige der anteiligen Änderungen je Sektor
-> * [ ] Toggles für Sektor & Gesamtübersicht
-> * [ ] 
-> * [ ] 
+> * [ ] Anzeige der anteiligen Änderungen je Sektor
 
 
 ## Features:
