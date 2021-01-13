@@ -8,11 +8,11 @@
 > * [X] Line Chart: CO2-Emissionen 2019/2020
 > * [X] Line Chart: COVID-19 Fälle
 > * [X] Länderauswahl - Dropdown Menü
-> * [X] Scrollbasierte Änderungen am CO2 Graphen
-> * [X] Anzeige der Änderung zum Vorjahr
-> * [X] Aufteilung in Sektoren
-> * [X] Dynamische Informationen im Erklärungstext je nach Länderwahl
 > * [X] Visualisierung der Lockdown Phasen
+> * [X] Scrollbasierte Änderungen am CO2 Graphen (CO2, Unterschied, Sektoren, Überblick)
+> * [X] Beschreibende und erklärende Texte
+> * [X] Dynamische Informationen im Erklärungstext je nach Länderwahl
+
 
 > **Nice to Have Features**
 > * [X] Animierte Änderungen
