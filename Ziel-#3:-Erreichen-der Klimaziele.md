@@ -5,20 +5,18 @@
 
 
 ## Stand
-** Must Have Features**
-> * Line Chart: Überblick über den CO2 Ausstoßes seit 1750
-> * Regler für die angezeigten Jahre
-> * Prognoselinien
-> * Es geht so weiter wie 2019
-> * Es geht so weiter wie 2020
-> * Beschreibende und erklärende Texte
-> * Länderauswähl - durch Dropdown Menü
-**Nice to Have Features**
-> *  Animationen
-> *  Hover Interaktion
-> *  Anzeige des verbleibenden Budgets seit Anfang der Aufzeichnungen
-> *  Countdown bis zum Ablauf des CO2 Budgets in beiden Szenarien
-> *  Anzeigen des voraussichtlichen Doomsday
+> **Must Have Features**
+> * [X] Line Chart: Überblick über den CO2 Ausstoßes seit 1750
+> * [X] Regler für die angezeigten Jahre
+> * [X] Prognoselinien
+> * [X] Beschreibende und erklärende Texte
+
+> **Nice to Have Features**
+> * [X] Animationen
+> * [X] Anzeigen des voraussichtlichen Doomsday
+> * [X] Countdown bis zum Ablauf des CO2 Budgets in beiden Szenarien
+> * [ ] Hover Interaktion
+
 
 ## Features:
 
