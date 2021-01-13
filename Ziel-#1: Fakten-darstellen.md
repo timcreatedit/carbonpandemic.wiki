@@ -25,7 +25,7 @@
 ## Features: 
 ### Darstellung der Co2-Daten für 2019 und 2020 als Line Graph
 * Dynamische Verarbeitung und Berechnung der relevanten Daten (**Tim Lehmann**)
-* Erstellen des Co2 Graphen, Styling,(**Tim Lehmann**)
+* Erstellen des Co2 Graphen, Styling (**Tim Lehmann**)
 * Reaktivität und Animation bei Änderung des Landes (**Tim Lehmann**)
 * Einarbeitung von dynamischen Fakten als Textbausteine in den Beschreibungstext (**Tim Lehmann**)
 
