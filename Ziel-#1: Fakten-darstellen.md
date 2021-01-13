@@ -3,9 +3,9 @@
 * Gegenüberstellung des CO2-Ausstosses von 2020 und 2019
 
 ## Stand
-> * Noch nicht gestartet [ ]
-> * In progress [-]
-> * Fertig [X]
+> Noch nicht gestartet [ ]
+> In progress [-]
+> Fertig [X]
 
 > * **Must Have Features**
 > * Line Chart: CO2-Emissionen 2019/2020
