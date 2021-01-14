@@ -50,12 +50,6 @@ Zu Beginn nahmen wir an, dass wir die Animationen der Graphen ganz zum Schluss e
 #### Auffälligkeiten
 Ein difference chart wird in D3 mithilfe von clip-paths umgesetzt. Jede Differenzfläche wird auf einer Seite von einem clip-path abgeschnitten. Das D3 Beispiel zu diesem Typ Graphen ist allerdings sehr spärlich dokumentiert, und es wird nicht genau gezeigt, welcher clip-path welche Funktion hat. Wenn man dann das Beispiel nicht 1:1 übernehmen kann (bspw. weil die Daten anders aufgebaut sind), ist es sehr schwierig zu verstehen welche Anpassungen man vornehmen muss. 
 
-### Hover-Interaktion mit dem Co2- und Corona-Graphen 
-* genaueres Anzeigen von detaillierteren Informationen: gewähltes Datum, zugehörige Werte des Graphen und teils zugehörige Prozentanzeigen. - Detail on Demand (**Niklas Hirsch**)
-
-#### Auffälligkeiten
-Anfangs hatte ich Schwierigkeiten ein Tooltip zu erstellen das sich mit der Maus mit bewegt und bei dem dynamisch der Text verändert und an die Daten angepasst wir. Auch das Errechnen der zugehörigen Daten zur jeweiligen Mausposititon war nicht so einfach. Zudem stellte sich das Anordnen des Textes bei veränderter Zeilenanzahl, Größe, Länge des Textes als Herausforderung dar.
-
 ### Covid-Fallzahlen als Line-Graph
 * Anzeige der täglichen Fallzahlen für die unterschiedlichen Länder. - Overview (**Louis Grüll**)
 
