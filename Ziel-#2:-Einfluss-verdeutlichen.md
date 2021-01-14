@@ -46,6 +46,11 @@ public getSectorsPerDay(country: Countries): {[id: string]: number | Date}[] {
   }
 ```
 
+### Hover-Interaktion mit dem Co2- und Corona-Graphen 
+* genaueres Anzeigen von detaillierteren Informationen: gewähltes Datum zur Mausposition, zugehörige Werte des Graphen und teils zugehörige berechnete Prozentanzeigen. - Detail on Demand (**Niklas Hirsch**)
+
+#### Auffälligkeiten
+Zu Beginn dachte ich, dass die Umsetzung einer Hoverfunktionalität nicht allzu schwierig fallen sollte, doch durch die recht unintuitive zu implementierende D3 Struktur stellte sich dies als eine komplizierte Aufgabe heraus. Anfangs musste ich durch viel Internetrecherche die Grundidee und den Aufbau/das Arbeiten mit D3 verstehen. Ein wichtiger Punkt dabei ist das Anbinden der richtigen Daten an das jeweilige svg-element, um den Text im angezeigten Tooltip dynamisch durch das Anpassen der Daten ändern zu können. Hierbei musste eine gut gewählte Struktur der angehängten svg-element gewählt werden. Außerdem musste das Tooltip mit der Maus mit bewegt werden und dabei die zugehörigen Daten erfasst und upgedatet werden. Das Errechnen dieser zugehörigen Daten zur jeweiligen Mausposititon war nicht trivial. Zudem stellte sich das Anordnen des Textes bei veränderter Zeilenanzahl, Größe, Länge des Textes angepasst an die Veränderung des Graphen als Herausforderung dar die mit der Entwickelten Erfahrung gegen ende immer besser gemeistert werden konnte.
 
 ## Geeignete Datensätze: 
 * carbon-monitor-maingraphdatas.json
