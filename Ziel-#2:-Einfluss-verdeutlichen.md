@@ -14,7 +14,8 @@
 
 > **Nice to Have Features**
 > * [X] Animationen
-> * [ ] Anzeige der anteiligen Änderungen je Sektor
+> * [ ] Sektorauswahl per Dropdown -> Graph 2019/2020 innerhalb des gewählten Sektors (Anzeige der anteiligen Änderungen je Sektor)
+> * [ ] Weiße Line bei Sektoren-Ansicht ausblenden
 
 
 ## Features:
