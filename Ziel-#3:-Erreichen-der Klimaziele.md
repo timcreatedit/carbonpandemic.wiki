@@ -16,6 +16,7 @@
 > * [X] Anzeigen des voraussichtlichen Doomsday
 > * [X] Countdown bis zum Ablauf des CO2 Budgets in beiden Szenarien
 > * [X] Hover Interaktion
+> * [ ] Dropdown wechselt auf Welt und wird ausgegraut
 
 
 ## Features:
