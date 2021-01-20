@@ -17,10 +17,10 @@
 > **Nice to Have Features**
 > * [X] Animierte Änderungen
 > * [X] Detaillierte Informationen beim Hovern (Hover-Funktion)
-> * [ ] Rest of the World in COVID-Data
-> * [ ] Hoverinformation zu den Lockdownphasen
-> * [ ] Farben Graph 2019/20202 anpassen
-> * [ ] Wechsel zwischen absoluten und relativen Daten
+> * [ ] Rest of the World in COVID-Data (Louis)
+> * [ ] Hoverinformation zu den Lockdownphasen (Niklas H.)
+> * [ ] Farben Graph 2019/20202 anpassen (Niklas H., Yara)
+> * [ ] Wechsel zwischen absoluten und relativen Daten (Yara)
 
 > * [ ] Texte nochmal besser formatieren, evtl. Zitate einbinden
 > * [ ] Wechsel in Covid Chart zwischen Faktoren (Neuinfektionen, Gesamt, R-Wert)
