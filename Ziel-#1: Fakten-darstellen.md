@@ -22,6 +22,7 @@
 > * [ ] Farben Graph 2019/20202 anpassen
 > * [ ] Wechsel zwischen absoluten und relativen Daten
 
+> * [ ] Texte nochmal besser formatieren, evtl. Zitate einbinden
 > * [ ] Wechsel in Covid Chart zwischen Faktoren (Neuinfektionen, Gesamt, R-Wert)
 > * [ ] Vergleichsmodus von 2 Ländern
 
