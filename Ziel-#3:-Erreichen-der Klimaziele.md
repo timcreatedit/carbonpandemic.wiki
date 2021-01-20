@@ -15,7 +15,7 @@
 > * [X] Animationen
 > * [X] Anzeigen des voraussichtlichen Doomsday
 > * [X] Countdown bis zum Ablauf des CO2 Budgets in beiden Szenarien
-> * [ ] Hover Interaktion
+> * [X] Hover Interaktion
 
 
 ## Features:
