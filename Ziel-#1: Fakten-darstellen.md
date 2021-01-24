@@ -19,7 +19,7 @@
 > * [X] Detaillierte Informationen beim Hovern (Hover-Funktion)
 > * [X] Rest of the World in COVID-Data (Louis)
 > * [ ] Hoverinformation zu den Lockdownphasen (Niklas H.)
-> * [ ] Farben Graph 2019/20202 anpassen (Niklas H., Yara)
+> * [X] Farben Graph 2019/20202 anpassen (Niklas H., Yara)
 > * [ ] Wechsel zwischen absoluten und relativen Daten (Yara)
 
 > * [X] Svg größe responsiv (Niklas H.)
