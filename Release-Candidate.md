@@ -1,5 +1,5 @@
 # Todo's
-* [ ] Dropdown wechselt auf Welt und wird ausgegraut (Niklas.E)
+* [X] Dropdown wechselt auf Welt und wird ausgegraut (Niklas.E)
 * [ ] Hoverinformation zu den Lockdownphasen (Niklas H.)
 * [ ] Farben von Bedienelementen anpassen (neutral) (Yara)
 * [X] Dropdown im Text passend zum globalen Dropdown anpassen (N.H)
