@@ -1,4 +1,5 @@
 # Todo's
+* [ ] Dropdown wechselt auf Welt und wird ausgegraut (Niklas.E)
 * [ ] Farben von Bedienelementen anpassen (neutral) (Yara)
 * [ ] Dropdown im Text passend zum globalen Dropdown anpassen (N.H)
 * [ ] Hover-bugs: Linien volle Größe, Text der herausragt, Farben anpassen (N.H)
@@ -12,7 +13,7 @@
 * [ ] Letzte Legende Co2/MtCo2 falsch geschrieben -> anpassen (N.E)
 * [ ] Achsen-skalierung bei relativen Daten (damit mehr erkennbar ist) (Louis)
 * [ ] Daten relativ zur Bewohnerzahl (Louis)
-* [ ] Alle Quellen aufnehmen (Louis, N.E)
+* [ ] Alle Quellen aufnehmen - Format vereinheitlichen (Louis, N.E)
 ------------------------------------
 * [ ] Animationen in Chrome anpassen (Tim)
 ------------------------------------
