@@ -16,6 +16,6 @@
 * [ ] Daten relativ zur Bewohnerzahl (Louis)
 * [ ] Alle Quellen aufnehmen - Format vereinheitlichen (Louis, N.E)
 ------------------------------------
-* [ ] Animationen in Chrome anpassen (Tim)
+* [X] Animationen in Chrome anpassen (Tim)
 ------------------------------------
 * [ ] Todo's zu den Zielen und dem Readme updaten - sinnvolle nice-to-haves
