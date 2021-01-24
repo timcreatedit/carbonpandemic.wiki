@@ -16,7 +16,7 @@
 > * [X] Animationen
 > * [X] Sektorauswahl per Dropdown -> Graph 2019/2020 innerhalb des gewählten Sektors (Anzeige der anteiligen Änderungen je Sektor) (Tim)
 > * [X] Weiße Line bei Sektoren-Ansicht ausblenden (Tim)
-> * [ ] Website auf Farbenblindheit überprüfen/ändern (Sim Daltonism) (Niklas H., Yara)
+> * [X] Website auf Farbenblindheit überprüfen/ändern (Sim Daltonism) (Yara)
 
 ## Features:
 
