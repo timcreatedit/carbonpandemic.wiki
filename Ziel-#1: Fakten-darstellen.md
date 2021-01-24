@@ -20,10 +20,10 @@
 > * [X] Rest of the World in COVID-Data (Louis)
 > * [ ] Hoverinformation zu den Lockdownphasen (Niklas H.)
 > * [X] Farben Graph 2019/20202 anpassen (Niklas H., Yara)
-> * [ ] Wechsel zwischen absoluten und relativen Daten (Yara)
+> * [X] Wechsel zwischen absoluten und relativen Daten (Yara)
 
 > * [X] Svg größe responsiv (Niklas H.)
-> * [ ] Texte nochmal besser formatieren, evtl. Zitate einbinden
+> * [X] Texte nochmal besser formatieren, evtl. Zitate einbinden
 > * [ ] Wechsel in Covid Chart zwischen Faktoren (Neuinfektionen, Gesamt, R-Wert)
 > * [ ] Vergleichsmodus von 2 Ländern
 
