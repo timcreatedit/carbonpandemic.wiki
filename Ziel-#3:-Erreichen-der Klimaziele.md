@@ -17,8 +17,8 @@
 > * [X] Countdown bis zum Ablauf des CO2 Budgets in beiden Szenarien
 > * [X] Hover Interaktion
 > * [ ] Dropdown wechselt auf Welt und wird ausgegraut (Niklas.E)
-> * [ ] Aufsummieren der Co2 Werte als Graph (Louis, Tim)
-> * [ ] Legende um Histroic Line erweitern (Yara)
+> * [X] Aufsummieren der Co2 Werte als Graph
+> * [X] Legende um Histroic Line erweitern
 
 
 ## Features:
