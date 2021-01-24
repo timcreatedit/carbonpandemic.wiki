@@ -3,7 +3,7 @@
 * [ ] Hoverinformation zu den Lockdownphasen (Niklas H.)
 * [ ] Farben von Bedienelementen anpassen (neutral) (Yara)
 * [X] Dropdown im Text passend zum globalen Dropdown anpassen (N.H)
-* [ ] Hover-bugs: Linien volle Größe, Text der herausragt, Farben anpassen (N.H)
+* [ ] Hover-bugs: [X] Linien volle Größe, [ ] Text der herausragt, [X] Farben anpassen (N.H)
 * [X] Gradziel im Text anpassen
 * [X] Legende im letzten Abschnitt
 * [ ] Letzter Graph y-Achsenbeschriftung zu klein/abgeschnitten (N.E)
