@@ -14,5 +14,5 @@
 * [ ] Achsen-skalierung bei relativen Daten (damit mehr erkennbar ist)
 * [ ] Alle Quellen aufnehmen
 * [ ] Daten relativ zur Bewohnerzahl
-
+------------------------------------
 * [ ] Todo's zu den Zielen und dem Readme updaten - sinnvolle nice-to-haves
