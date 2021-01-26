@@ -23,6 +23,7 @@
 * [ ] Prognosis graph update tooltip on scroll (Tim)
 * [X] Dropdown Text Arrow fix small Layout Bug (N.H)
 * [ ] Only one sector hide (100%)
+* [ ] Text an realtive, per capita anpassen lassen
 ------------------------------------
 * [X] Animationen in Chrome anpassen (Tim)
 ------------------------------------
