@@ -20,6 +20,7 @@
 * [ ] Code kommentieren (Tim)
 * [ ] Copyright Ende (Name etc.) (Tim)
 * [ ] Focus, farbe Slider (N.H)
+* [ ] Prognosis graph update tooltip on scroll (Tim)
 ------------------------------------
 * [X] Animationen in Chrome anpassen (Tim)
 ------------------------------------
