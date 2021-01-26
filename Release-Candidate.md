@@ -17,7 +17,9 @@
 * [ ] Alle Quellen aufnehmen - Format vereinheitlichen (Louis, N.E, Tim)
 * [ ] Toggle bei Sektoren fixen (Yara)
 * [ ] Update Readme für finale Abgabe nicht internet explorer nutzen etc. (Louis)
-* [ ] Code kommentieren
+* [ ] Code kommentieren (Tim)
+* [ ] Copyright Ende (Name etc.) (Tim)
+* [ ] Focus, farbe Slider (N.H)
 ------------------------------------
 * [X] Animationen in Chrome anpassen (Tim)
 ------------------------------------
