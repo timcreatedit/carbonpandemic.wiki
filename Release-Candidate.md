@@ -22,6 +22,7 @@
 * [ ] Focus, farbe Slider (N.H)
 * [ ] Prognosis graph update tooltip on scroll (Tim)
 * [X] Dropdown Text Arrow fix small Layout Bug (N.H)
+* [ ] Only one sector hide (100%)
 ------------------------------------
 * [X] Animationen in Chrome anpassen (Tim)
 ------------------------------------
