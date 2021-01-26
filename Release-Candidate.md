@@ -16,13 +16,13 @@
 * [ ] Daten relativ zur Bewohnerzahl (Louis)
 * [ ] Alle Quellen aufnehmen - Format vereinheitlichen (Louis, N.E, Tim)
 * [ ] Toggle bei Sektoren fixen (Yara)
-* [ ] Update Readme für finale Abgabe nicht internet explorer nutzen etc. (Louis)
+* [ ] Update Readme für finale Abgabe nicht internet explorer nutzen etc. (Louis, Tim)
 * [ ] Code kommentieren (Tim)
 * [ ] Copyright Ende (Name etc.) (Tim)
-* [ ] Focus, farbe Slider (N.H)
+* [X] Focus, farbe Slider (N.H)
 * [ ] Prognosis graph update tooltip on scroll (Tim)
 * [X] Dropdown Text Arrow fix small Layout Bug (N.H)
-* [ ] Only one sector hide (100%)
+* [X] Only one sector hide (100%)
 * [ ] Text an realtive, per capita anpassen lassen
 ------------------------------------
 * [X] Animationen in Chrome anpassen (Tim)
