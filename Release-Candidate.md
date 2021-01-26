@@ -6,7 +6,7 @@
 * [X] Hover-bugs: [X] Linien volle Größe, [X] Text der herausragt, [X] Farben anpassen (N.H)
 * [X] Gradziel im Text anpassen
 * [X] Legende im letzten Abschnitt
-* [ ] Letzter Graph y-Achsenbeschriftung zu klein/abgeschnitten (N.E)
+* [X] Letzter Graph y-Achsenbeschriftung zu klein/abgeschnitten (N.E)
 * [X] Vertikale Linien von 3.1 Graph in 3.2
 * [X] Regler auf volle breite des 3 Graphens (Tim)
 * [X] Dropdown 1.5 und 2°C zum letzten Graphen verschieben
