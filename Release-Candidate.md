@@ -16,6 +16,7 @@
 * [ ] Daten relativ zur Bewohnerzahl (Louis)
 * [ ] Alle Quellen aufnehmen - Format vereinheitlichen (Louis, N.E, Tim)
 * [ ] Toggle bei Sektoren fixen (Yara)
+* [ ] Write in Readme that you schouldn't use internet explorer (Yara)
 ------------------------------------
 * [X] Animationen in Chrome anpassen (Tim)
 ------------------------------------
