@@ -21,7 +21,7 @@
 * [ ] Copyright Ende (Name etc.) (Tim)
 * [ ] Focus, farbe Slider (N.H)
 * [ ] Prognosis graph update tooltip on scroll (Tim)
-* [ ] Dropdown Text Arrow fix small Layout Bug (N.H)
+* [X] Dropdown Text Arrow fix small Layout Bug (N.H)
 ------------------------------------
 * [X] Animationen in Chrome anpassen (Tim)
 ------------------------------------
