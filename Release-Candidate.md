@@ -14,7 +14,7 @@
 * [X] Letzte Legende Co2/MtCo2 falsch geschrieben -> anpassen (N.E)
 * [ ] Achsen-skalierung bei relativen Daten (damit mehr erkennbar ist) (Louis)
 * [ ] Daten relativ zur Bewohnerzahl (Louis)
-* [ ] Alle Quellen aufnehmen - Format vereinheitlichen (Louis, N.E)
+* [ ] Alle Quellen aufnehmen - Format vereinheitlichen (Louis, N.E, Tim)
 * [ ] Toggle bei Sektoren fixen (Yara)
 ------------------------------------
 * [X] Animationen in Chrome anpassen (Tim)
