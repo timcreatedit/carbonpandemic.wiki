@@ -11,7 +11,7 @@
 * [X] Regler auf volle breite des 3 Graphens (Tim)
 * [X] Dropdown 1.5 und 2°C zum letzten Graphen verschieben
 * [X] 2050 - 3 Graph wird beim verschieben des Reglers abgeschnitten -> anpassen (Yara)
-* [ ] Letzte Legende Co2/MtCo2 falsch geschrieben -> anpassen (N.E)
+* [X] Letzte Legende Co2/MtCo2 falsch geschrieben -> anpassen (N.E)
 * [ ] Achsen-skalierung bei relativen Daten (damit mehr erkennbar ist) (Louis)
 * [ ] Daten relativ zur Bewohnerzahl (Louis)
 * [ ] Alle Quellen aufnehmen - Format vereinheitlichen (Louis, N.E)
