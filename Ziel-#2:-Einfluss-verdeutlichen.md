@@ -14,9 +14,9 @@
 
 > **Nice to Have Features**
 > * [X] Animationen
-> * [X] Sektorauswahl per Dropdown -> Graph 2019/2020 innerhalb des gewählten Sektors (Anzeige der anteiligen Änderungen je Sektor) (Tim)
-> * [X] Weiße Line bei Sektoren-Ansicht ausblenden (Tim)
-> * [X] Website auf Farbenblindheit überprüfen/ändern (Sim Daltonism) (Yara)
+> * [X] Sektorauswahl per Dropdown -> Graph 2019/2020 innerhalb des gewählten Sektors (Anzeige der anteiligen Änderungen je Sektor)
+> * [X] Weiße Line bei Sektoren-Ansicht ausblenden
+> * [X] Website auf Farbenblindheit überprüfen/ändern (Sim Daltonism)
 
 ## Features:
 
