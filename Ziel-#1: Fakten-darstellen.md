@@ -18,9 +18,9 @@
 > * [X] Animierte Änderungen
 > * [X] Detaillierte Informationen beim Hovern (Hover-Funktion)
 > * [X] Rest of the World in COVID-Data (Louis)
-> * [ ] Hoverinformation zu den Lockdownphasen (Niklas H.)
-> * [X] Farben Graph 2019/20202 anpassen (Niklas H., Yara)
-> * [X] Wechsel zwischen absoluten und relativen Daten (Yara)
+> * [X] Hoverinformation zu den Lockdownphasen
+> * [X] Farben Graph 2019/20202 anpassen
+> * [X] Wechsel zwischen absoluten und relativen Daten
 
 > * [X] Svg größe responsiv (Niklas H.)
 > * [X] Texte nochmal besser formatieren, evtl. Zitate einbinden
