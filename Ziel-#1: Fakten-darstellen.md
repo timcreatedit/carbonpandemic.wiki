@@ -18,7 +18,6 @@
 > * [X] Animierte Änderungen
 > * [X] Detaillierte Informationen beim Hovern in beiden Graphen
 > * [X] Wechsel zwischen absoluten und relativen Daten
-
 > * [X] Responsiv Layout
 > * [X] Texte nochmal besser formatieren, evtl. Zitate einbinden
 > * [ ] Wechsel in Covid Chart zwischen Faktoren (Neuinfektionen, Gesamt, R-Wert)
