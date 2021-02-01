@@ -15,7 +15,6 @@
 > **Nice to Have Features**
 > * [X] Animationen
 > * [X] Dropdown-menu für Sektorauswahl - Graph 2019/2020 innerhalb des gewählten Sektors
-> * [X] Weiße Line bei Sektoren-Ansicht ausblenden
 > * [X] Website benutzbar auch mit Farbenblindheit
 
 ## Features:
