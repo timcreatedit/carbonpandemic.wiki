@@ -17,7 +17,8 @@
 > **Nice to Have Features**
 > * [X] Animierte Änderungen
 > * [X] Detaillierte Informationen beim Hovern in beiden Graphen
-> * [X] Wechsel zwischen absoluten und relativen Daten
+> * [X] Line Chart Ansicht über Toggl-Button: Ansicht Absoluten Daten - Anteil an Welt
+> * [X] Line Chart Ansicht über Toggl-Button: Ansicht Daten pro Einwohner (per Capita) - im gewählten Land
 > * [X] Responsiv Layout
 > * [X] Texte nochmal besser formatieren, evtl. Zitate einbinden
 > * [ ] Wechsel in Covid Chart zwischen Faktoren (Neuinfektionen, Gesamt, R-Wert)
