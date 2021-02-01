@@ -16,10 +16,7 @@
 
 > **Nice to Have Features**
 > * [X] Animierte Änderungen
-> * [X] Detaillierte Informationen beim Hovern (Hover-Funktion)
-> * [X] Rest of the World in COVID-Data (Louis)
-> * [X] Hoverinformation zu den Lockdownphasen
-> * [X] Farben Graph 2019/20202 anpassen
+> * [X] Detaillierte Informationen beim Hovern in beiden Graphen
 > * [X] Wechsel zwischen absoluten und relativen Daten
 
 > * [X] Responsiv Layout
