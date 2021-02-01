@@ -9,16 +9,14 @@
 > * [X] Line Chart: Überblick über den CO2 Ausstoßes seit 1750
 > * [X] Regler für die angezeigten Jahre
 > * [X] Prognoselinien
-> * [X] Beschreibende und erklärende Texte
+> * [X] Beschreibende und erklärende Texte mit dynamischen Informationen
 
 > **Nice to Have Features**
 > * [X] Animationen
 > * [X] Anzeigen des voraussichtlichen Doomsday
 > * [X] Countdown bis zum Ablauf des CO2 Budgets in beiden Szenarien
 > * [X] Hover Interaktion
-> * [X] Dropdown wechselt auf Welt und wird ausgegraut
 > * [X] Aufsummieren der Co2 Werte als Graph
-> * [X] Legende um Histroic Line erweitern
 
 
 ## Features:
