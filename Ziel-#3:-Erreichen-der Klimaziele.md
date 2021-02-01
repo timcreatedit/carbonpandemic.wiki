@@ -17,6 +17,7 @@
 > * [X] Countdown bis zum Ablauf des CO2 Budgets in beiden Szenarien
 > * [X] Hover Interaktion
 > * [X] Aufsummieren der Co2 Werte als Graph
+> * [X] Line Chart: Aufsummierte Co2 Werte – vorhandenes Budget, erreichen der Klimaziele (2°-, 1.5°-Ziel)
 
 
 ## Features:
