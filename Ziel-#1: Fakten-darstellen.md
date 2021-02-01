@@ -22,7 +22,7 @@
 > * [X] Farben Graph 2019/20202 anpassen
 > * [X] Wechsel zwischen absoluten und relativen Daten
 
-> * [X] Svg größe responsiv (Niklas H.)
+> * [X] Responsiv Layout
 > * [X] Texte nochmal besser formatieren, evtl. Zitate einbinden
 > * [ ] Wechsel in Covid Chart zwischen Faktoren (Neuinfektionen, Gesamt, R-Wert)
 > * [ ] Vergleichsmodus von 2 Ländern
